@@ -13,9 +13,6 @@
   <a href="https://www.npmjs.com/package/@akslcw/dsh-negative-ledger">
     <img src="https://img.shields.io/npm/v/@akslcw/dsh-negative-ledger?style=flat-square&logo=npm&label=%40akslcw%2Fdsh-negative-ledger&color=CB3837" alt="npm package" />
   </a>
-  <a href="mailto:suxin2377@gmail.com">
-    <img src="https://img.shields.io/badge/Email-suxin2377%40gmail.com-2563EB?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
 </p>
 
 </div>
@@ -74,6 +71,16 @@
 ---
 
 ### GitHub Overview · 开源概览
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akslcw/akslcw/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akslcw/akslcw/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/akslcw/akslcw/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
+
+<br/>
 
 <div align="center">
   <picture>
