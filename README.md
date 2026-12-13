@@ -34,13 +34,13 @@
 | [**negative-ledger**](https://github.com/akslcw/negative-ledger) | Evidence-bound negative-knowledge gate for coding agents — records disproven paths with precondition witnesses, blocks repeated failures, auto-invalidates when the evidence changes. Published on [npm](https://www.npmjs.com/package/@akslcw/dsh-negative-ledger), listed in [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin).<br/>面向 Coding Agent 的证据绑定负知识账本，阻断无效重试并在环境变更时自动失效。 | `TypeScript` `SQLite` `MCP` `Node.js` |
 | [**enterprise-support-agent**](https://github.com/akslcw/enterprise-support-agent) | Multi-agent customer support system: supervisor routing, local RAG, dynamic MCP tools, human-in-the-loop approval, PostgreSQL checkpoints & Redis caching.<br/>企业级多 Agent 客服系统，集成 RAG、MCP、人工审批流与持久化会话记忆。 | `Python` `FastAPI` `RAG` `MCP` `PostgreSQL` `Redis` |
 | [**WorkLens**](https://github.com/akslcw/WorkLens) | Privacy-first Windows work insights platform: personal activity recaps, authorized team analytics and AI-generated reports via a lightweight desktop client.<br/>隐私优先的 Windows 工作洞察平台：个人回顾、授权团队分析与 AI 报告。 | `Java` `Spring Boot` `Vue 3` `TypeScript` `PostgreSQL` |
+| [**support-platform-ai-upgrade**](https://github.com/akslcw/support-platform-ai-upgrade) | Engineering boundary reference for integrating AI into legacy Java systems: Spring Boot owns auth/audit/MySQL, FastAPI provides bounded RAG/AI suggestions, verified by shared cross-language contract tests and real-HTTP fault-injection tests.<br/>传统 Java 系统接入 AI 的工程边界参考实现，含跨语言双向契约测试、真实 HTTP 故障注入与 MySQL 集成测试。 | `Java 21` `Spring Boot` `FastAPI` `MySQL` `Docker` |
 
 <details>
 <summary><b>Other Projects · 其他项目</b></summary>
 <br/>
 
-- [**support-platform-ai-upgrade**](https://github.com/akslcw/support-platform-ai-upgrade) — Spring Boot owns auth/audit/business data; FastAPI provides bounded, schema-validated AI/RAG suggestions with graceful degradation. · `Java` `FastAPI` `MySQL`
-- [**campus-market**](https://github.com/akslcw/campus-market) — Campus secondhand marketplace with user app, admin console, DeepSeek-assisted moderation and Docker Compose deployment. · `Spring Boot 3` `Vue 3` `MySQL`
+- [**campus-market**](https://github.com/akslcw/campus-market) — Campus secondhand marketplace with user app, admin console, DeepSeek-assisted moderation, multi-stage Docker Compose & CI. · `Spring Boot 3` `Vue 3` `MySQL`
 
 </details>
 
